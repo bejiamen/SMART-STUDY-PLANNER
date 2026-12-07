@@ -1,0 +1,48 @@
+# Donnees du Smart Study Planner
+# SUBJECT;nom;coefficient;difficulte
+SUBJECT;Programmation Orientee Objet;3.0;ELEVEE
+SUBJECT;Bases de Donnees Relationnelles;2.5;MOYENNE
+SUBJECT;Algorithmique et Structures de Donnees;3.0;ELEVEE
+SUBJECT;Systemes d Exploitation et Reseaux;2.0;MOYENNE
+SUBJECT;Analyse Financiere et Comptabilite;2.0;MOYENNE
+SUBJECT;Statistiques et Probabilites;2.5;ELEVEE
+SUBJECT;Communication et Anglais des Affaires;1.5;FAIBLE
+# EXAM;nomMatiere;AAAA-MM-JJ;HH:MM
+EXAM;Programmation Orientee Objet;2026-12-11;09:00
+EXAM;Statistiques et Probabilites;2026-12-13;14:00
+EXAM;Bases de Donnees Relationnelles;2026-12-15;09:00
+EXAM;Algorithmique et Structures de Donnees;2026-12-17;11:00
+EXAM;Systemes d Exploitation et Reseaux;2026-12-19;09:00
+EXAM;Analyse Financiere et Comptabilite;2026-12-21;14:00
+EXAM;Communication et Anglais des Affaires;2026-12-22;10:30
+# TASK;titre;description;nomMatiere;type;AAAA-MM-JJ;duree;priorite;statut
+TASK;Heritage Polymorphisme et Interfaces;Reviser les chapitres 4 et 5 du cours de Mme Achour;Programmation Orientee Objet;REVISER_CHAPITRE;2026-12-08;3;5;TERMINEE
+TASK;Collections Java ArrayList et HashSet;Refaire la serie de TD sur les collections generiques;Programmation Orientee Objet;REALISER_EXERCICE;2026-12-09;2;5;EN_COURS
+TASK;Examen Blanc POO Java SE;Traiter le sujet de la session principale 2025 en temps limite;Programmation Orientee Objet;PREPARER_EXAMEN;2026-12-10;3;5;A_FAIRE
+TASK;Serie Exercices Tests d Hypothese;Calculer les intervalles de confiance et tests du Khi-deux;Statistiques et Probabilites;REALISER_EXERCICE;2026-12-11;3;5;A_FAIRE
+TASK;Annales Statistiques 2025;Corriger les exercices de regression lineaire;Statistiques et Probabilites;PREPARER_EXAMEN;2026-12-12;2;4;A_FAIRE
+TASK;Normalisation et Formes Normales;Reviser 1FN 2FN 3FN et BCNF sur etudes de cas;Bases de Donnees Relationnelles;REVISER_CHAPITRE;2026-12-07;2;4;TERMINEE
+TASK;Requetes SQL Avancees et Vues;S entrainer sur les jointures externes et sous-requetes;Bases de Donnees Relationnelles;REALISER_EXERCICE;2026-12-14;2;3;A_FAIRE
+TASK;Arbres Binaires de Recherche;Reviser parcours prefixe infixe postfixe et equilibrage;Algorithmique et Structures de Donnees;REVISER_CHAPITRE;2026-12-13;3;5;TERMINEE
+TASK;Algorithmes de Tri et Complexite;Comparer tri rapide tri fusion et calcul de complexite O(n log n);Algorithmique et Structures de Donnees;REALISER_EXERCICE;2026-12-15;3;4;EN_COURS
+TASK;Sujet Revision Algorithmique;Implementer une file de priorite et un graphe oriente;Algorithmique et Structures de Donnees;PREPARER_EXAMEN;2026-12-16;2;4;A_FAIRE
+TASK;Gestion des Processus et Memoire;Reviser ordonnancement CPU pagination et segmentation;Systemes d Exploitation et Reseaux;REVISER_CHAPITRE;2026-12-17;2;3;A_FAIRE
+TASK;Analyse du Bilan et Soldes Intermediaires;Reviser calcul de la CAF du FRNG et du BFR;Analyse Financiere et Comptabilite;REVISER_CHAPITRE;2026-12-18;2;3;TERMINEE
+TASK;Etude de Cas Rentabilite Entreprise;Calculer les ratios de liquidite et de solvabilite;Analyse Financiere et Comptabilite;REALISER_EXERCICE;2026-12-20;2;3;A_FAIRE
+TASK;Pitch Projet Business Computing;Preparer la presentation orale de 10 minutes en anglais;Communication et Anglais des Affaires;PREPARER_EXPOSE;2026-12-19;2;2;TERMINEE
+TASK;Redaction Email Professionnel et CV;Reviser les expressions formelles et etudes de cas;Communication et Anglais des Affaires;REVISER_CHAPITRE;2026-12-21;1;2;A_FAIRE
+TASK;Test securite;SSTI /SQL injection;Systemes d Exploitation et Reseaux;REALISER_EXERCICE;2026-12-07;1;2;EN_COURS
+# AVAILABILITY;AAAA-MM-JJ;maxHeures
+AVAILABILITY;2026-12-07;4
+AVAILABILITY;2026-12-08;3
+AVAILABILITY;2026-12-09;3
+AVAILABILITY;2026-12-10;4
+AVAILABILITY;2026-12-11;2
+AVAILABILITY;2026-12-12;4
+AVAILABILITY;2026-12-13;3
+AVAILABILITY;2026-12-14;3
+AVAILABILITY;2026-12-15;3
+AVAILABILITY;2026-12-16;4
+AVAILABILITY;2026-12-17;3
+AVAILABILITY;2026-12-18;3
+AVAILABILITY;2026-12-19;2
